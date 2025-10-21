@@ -6,6 +6,10 @@ import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import android.view.View
+import android.widget.Toast
+import android.widget.ImageView
+import android.content.Intent
+import com.google.android.material.button.MaterialButton
 
 class MainActivity2 : AppCompatActivity() {
 
@@ -23,6 +27,31 @@ class MainActivity2 : AppCompatActivity() {
                 insets
             }
         }
-        // NOTE: removed any findViewById(R.id.btnGetStarted) here because that button is in activity_main.xml
+
+        // Market icon
+        val imgMarket = findViewById<ImageView>(R.id.imgMarket)
+        imgMarket.setOnClickListener {
+            val intent = Intent(this, MainActivity3::class.java)
+            startActivity(intent)
+            Toast.makeText(this, "Market clicked!", Toast.LENGTH_SHORT).show()
+        }
+
+        // ViewProfile
+        val btnProfile = findViewById<MaterialButton>(R.id.viewProfileButton)
+        btnProfile.setOnClickListener {
+            startActivity(Intent(this, ProfileActivity::class.java))
+        }
+
+        // ViewAllPets
+        val viewAllButtonpets = findViewById<MaterialButton>(R.id.viewAllButtonpets)
+        viewAllButtonpets.setOnClickListener {
+            startActivity(Intent(this, AllPetsActivity::class.java))
+        }
+
+        // ViewAllEvents
+        val viewAllButtonEv = findViewById<MaterialButton>(R.id.viewAllButtonEv)
+        viewAllButtonEv.setOnClickListener {
+            startActivity(Intent(this, AllEventsActivity::class.java))
+        }
     }
 }

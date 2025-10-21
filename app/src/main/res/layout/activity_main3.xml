@@ -85,10 +85,11 @@
                         android:id="@+id/searchEditText"
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
-                        android:layout_weight="1"
                         android:layout_gravity="center_vertical"
+                        android:layout_weight="1"
                         android:background="@android:color/transparent"
                         android:hint="Search"
+                        android:minHeight="48dp"
                         android:textColor="@color/black"
                         android:textColorHint="#717171"
                         android:textSize="16sp" />
@@ -257,7 +258,8 @@
                     android:textColor="@color/black"
                     android:textSize="10dp"
                     android:textStyle="bold"
-                    app:cornerRadius="60dp" />
+                    app:cornerRadius="60dp"
+                    tools:ignore="TextSizeCheck" />
             </androidx.cardview.widget.CardView>
 
             <!-- Shopee Card -->
@@ -287,6 +289,7 @@
                     android:text="Mega Sale Discounts"/>
 
                 <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnBrowseShopee"
                     android:layout_width="150dp"
                     android:layout_height="wrap_content"
                     android:layout_marginLeft="15dp"
@@ -297,7 +300,8 @@
                     android:textColor="@color/black"
                     android:textSize="10dp"
                     android:textStyle="bold"
-                    app:cornerRadius="60dp"/>
+                    app:cornerRadius="60dp"
+                    tools:ignore="TextSizeCheck" />
             </androidx.cardview.widget.CardView>
         </LinearLayout>
 
